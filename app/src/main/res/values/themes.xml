@@ -8,4 +8,13 @@
         <item name="colorSecondaryVariant">#FF018786</item>
         <item name="colorOnSecondary">@color/black</item>
     </style>
+
+    <style name="Theme.DebugInstruments.Splash" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="android:windowBackground">#0A0A0F</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="colorPrimary">#FF00E676</item>
+        <item name="colorPrimaryVariant">#FF00C853</item>
+        <item name="colorOnPrimary">@color/black</item>
+    </style>
 </resources>
